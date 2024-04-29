@@ -1,7 +1,13 @@
+# 무한스크롤 시 api를 여러 번 호출하는 이슈
+
+<br>
+
 ## 문제 상황
 
-- 무한스크롤로 데이터가 모두 나온 이후에도 스크롤에 반응하여 api를 계속 호출하여 성능 저하에 영향을 미칠 수 있는 있음
+- 무한스크롤로 데이터가 모두 나온 이후에도 스크롤에 반응하여 api를 계속 호출하여 성능 저하에 영향을 미칠 수 있음
+- <a href="https://github.com/Codeit-Sprint-Part2-5team/Rolling/pull/49/commits/935be53feb51cfd7d0929158c271f616a62cb698"> 해당 커밋 링크 </a>
 
+<br>
 
 ## 문제 원인 추론
 
@@ -23,6 +29,7 @@ const handleScrollThrottle = throttle(() => {
 - document.documentElement.scrollTop : 컨텐츠 내에서 스크롤을 내린 만큼의 높이 <br>
 - document.documentElement.offsetHeight : 컨텐츠 전체의 높이 <br>
 
+<br>
 
 ## 해결방법
 
@@ -48,6 +55,8 @@ const getMessageData = async (limit) => {
   setMessageCount(data.messageCount); //추가
 };
 ```
+
+<br>
 
 ## 결과물
 
