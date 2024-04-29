@@ -5,7 +5,7 @@
 ## 문제 상황
 
 - 무한스크롤로 데이터가 모두 나온 이후에도 스크롤에 반응하여 api를 계속 호출하여 성능 저하에 영향을 미칠 수 있음
-- <a href="https://github.com/Codeit-Sprint-Part2-5team/Rolling/pull/49/commits/935be53feb51cfd7d0929158c271f616a62cb698"> 해당 커밋 링크 </a>
+- <a href="https://github.com/Codeit-Sprint-Part2-5team/Rolling/pull/49"> 해당 PR 링크 </a>
 
 <br>
 
